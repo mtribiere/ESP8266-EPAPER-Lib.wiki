@@ -1,1 +1,1 @@
-This page is part of the ESP8266 EPAPER library
+This page is part of the ESP8266 EPAPER library project
