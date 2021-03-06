@@ -6,7 +6,7 @@ To use it, you have 2 options :
 ## Install on your local machine
 You will be required to install the toolchain, and freeRTOS official SDK from Espressif
 
-* Step 1 : Get the toolchain
+* Step 1 : [Get the toolchain](https://github.com/mtribiere/ESP8266-EPAPER-Lib/wiki/Get-the-ESP8266-toolchain)
 
 ## Use the VirtualBox environment
 Coming soon
