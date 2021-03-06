@@ -37,7 +37,7 @@ To test the installation of the your new SDK, we will compile the get-started ex
 ***
 
 The compilation process could take a bit of time, since the entire SDK will have to be compiled for the first time. Consider getting yourself a coffee☕ <br>
-### If the compilation was successful, congrats, you have a fully working official ESP8266 SDK at you disposal ! 🥳 
+If the compilation was successful, congrats, you have a fully working official ESP8266 SDK at you disposal ! 🥳 
 
 
 
