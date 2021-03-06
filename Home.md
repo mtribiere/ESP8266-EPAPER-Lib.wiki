@@ -1,7 +1,7 @@
 # Welcome to the ESP8266-EPAPER-Lib wiki!<br>
 
-Here is Wiki that will help you getting started with the library.
-To use it, you have 2 options : 
+Here is Wiki that will help you getting started with the library. <br>
+Choose your way : 
 
 ## Option 1 : Install on your local machine
 You will be required to install the toolchain, and freeRTOS official SDK from Espressif
