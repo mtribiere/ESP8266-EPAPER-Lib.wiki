@@ -1,5 +1,3 @@
-# Get the ESP8266 toolchain
-
 In this section, we will just setup the workspace area, and download the toolchain from Espressif. <br>
 _Note : The toolchain link provided here works fine. However, those tools will be updated in the future, so be sure to check for any updates_
 
