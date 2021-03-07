@@ -15,4 +15,4 @@ You will be required to install the toolchain, and freeRTOS official SDK from Es
 ***
 
 ## Option 2 : Use the VirtualBox environment
-Coming soon
+Go to the dedicated page : [Here](https://github.com/mtribiere/ESP8266-EPAPER-Lib/wiki/Use-the-Virtualbox-environement)
