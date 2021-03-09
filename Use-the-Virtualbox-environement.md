@@ -3,5 +3,5 @@ In this section you can find the download link for the Virtualbox image. It cont
 
 You can download it [Here](https://we.tl/t-KjplOT02kk)
 
-> User : user
+> User : user <br>
 > Password : password
