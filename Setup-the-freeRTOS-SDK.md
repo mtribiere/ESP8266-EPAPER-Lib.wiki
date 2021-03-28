@@ -5,7 +5,7 @@ We will assume that you have already a workspace directory called "esp", and a s
 
 * First you need to clone the official repo from github (This operation could take a while depending on you internet connection)
  ```shell
-  $> cd ~/
+  $> cd ~/esp/
   $> git clone --recursive https://github.com/espressif/ESP8266_RTOS_SDK.git
 ```
 
